@@ -1,5 +1,9 @@
 # Binancetrade Panel
 
+> **⚠️ 本仓库已归档（旧项目 gridtrade）**：新项目已独立为
+> [JackLiKa/binancetrade](https://github.com/JackLiKa/binancetrade)，本仓库只读保留历史。
+> 详见 [ARCHIVED.md](ARCHIVED.md)。以下内容为 2026-12-04 之前的状态。
+
 面向 `binancetrade` 引擎的单用户量化面板：FastAPI 后端（SQLite 持久化 + 后台研究队列），
 以及一套同时服务两种外壳的 React 单页应用——浏览器（桌面侧边栏）与 WebView APK
 （移动端底部导航）。
